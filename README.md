@@ -280,7 +280,3 @@ rank-bm25==0.2.2
 langchain==0.1.0
 fastapi==0.104.1
 ```
-
----
-
-**Built for production-grade AI/ML applications**
